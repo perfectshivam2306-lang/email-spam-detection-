@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spam Detection AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>📧 Spam Detection AI</h1>
+    <p class="subtitle">Check if your message is spam or not</p>
+
+    <textarea id="message" placeholder="Type your message here..."></textarea>
+
+    <button onclick="checkSpam()">Check Message</button>
+
+    <div id="loader" class="hidden"></div>
+
+    <div id="output" class="hidden">
+        <h2 id="result"></h2>
+        <p id="confidence"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
